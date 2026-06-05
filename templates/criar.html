@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Nova Tarefa</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Cadastrar Nova Tarefa</h1>
+
+    <form method="POST">
+
+        <label>Título:</label>
+        <br>
+        <input type="text" name="titulo" required>
+        <br><br>
+
+        <label>Descrição:</label>
+        <br>
+        <textarea name="descricao"></textarea>
+        <br><br>
+
+        <button type="submit">
+            Salvar
+        </button>
+
+    </form>
+
+    <br>
+
+    <a href="/">
+        Voltar
+    </a>
+
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>TaskFlow</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>TaskFlow</h1>
+
+    <h2>Lista de Tarefas</h2>
+
+    <a href="/criar">
+        Nova Tarefa
+    </a>
+
+    <hr>
+
+  {% for tarefa in tarefas %}
+
+<div class="card">
+
+    <h3>{{ tarefa.titulo }}</h3>
+
+    <p>{{ tarefa.descricao }}</p>
+
+    <p><strong>Status:</strong> {{ tarefa.status }}</p>
+
+    <a href="/editar/{{ tarefa.id }}">
+        Editar
+    </a>
+
+    <a href="/excluir/{{ tarefa.id }}">
+        Excluir
+    </a>
+
+</div>
+
+{% endfor %}
+
+</body>
+
+</html>
